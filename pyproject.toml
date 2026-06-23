@@ -1,0 +1,13 @@
+[project]
+name = "ragidx-cli"
+version = "0.1.0"
+description = "Keyword index over local notes with top-k lookups"
+requires-python = ">=3.10"
+authors = [{ name = "askor2" }]
+license = { text = "MIT" }
+
+[project.scripts]
+ragidx = "ragidx.cli:main"
+
+[tool.setuptools]
+packages = ["ragidx"]
